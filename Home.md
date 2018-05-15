@@ -1,7 +1,7 @@
 ## Rodada 2, Regressão
 
 
-## **Equipe**
+## **Grupo 5**
 
 |Nome|E-mail|GitHub|
 |:----:|:------:|:------:|
