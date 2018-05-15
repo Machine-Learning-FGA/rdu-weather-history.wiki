@@ -1,7 +1,7 @@
-Welcome to the rdu-weather-history wiki!
+## Rodada 2, Regressão
 
 
-# **Equipe**
+## **Equipe**
 
 |Nome|E-mail|GitHub|
 |:----:|:------:|:------:|
